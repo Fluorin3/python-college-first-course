@@ -33,3 +33,10 @@
 #     10! = 3628800
 
 # Решение
+n = int(input("Число n: "))
+result = 1
+
+for i in range(1, n + 1):
+    result *= i
+    
+print(f"{n}! = {result}")

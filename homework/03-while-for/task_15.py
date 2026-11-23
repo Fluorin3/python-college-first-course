@@ -27,8 +27,8 @@
 #     Сумма квадратов: 385
 
 # Решение: исправьте программу ниже
-n = input("Число n: ")
-for number in range(1, n):
-    total = 0
-    total += number * number
-print("Сумма квадратов:", total)
+n = int(input("Число n: "))
+total = 0
+for i in range(1, n + 1):
+    total += i ** 2
+print(f"Сумма квадратов: {total}")

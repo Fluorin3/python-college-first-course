@@ -42,9 +42,15 @@
 # Решение: исправьте программу ниже
 total = 0
 count = 0
-number = int(input("Число (0 — конец): "))
-while number != 0
-    total += number
-    count =+ 1
-print("Сумма:", total)
-print("Количество:", count)
+
+while True:
+    n = int(input("Число (0 — конец): "))
+
+    if n == 0:
+        break
+    
+    total += n
+    count += 1
+
+print(f"Сумма: {total}")
+print(f"Количество: {count}")

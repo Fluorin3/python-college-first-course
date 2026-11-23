@@ -34,3 +34,17 @@
 #     Не совершенное
 
 # Решение
+n = int(input())
+
+print(f"Натуральное число: {n}")
+
+dividers = [] # или через 0 и сумму можно
+for i in range(1, n):
+    if n % i == 0:
+        dividers.append(i)
+
+if sum(dividers) == n:
+    print("Совершенное")
+
+else:
+    print("Не совершенное")

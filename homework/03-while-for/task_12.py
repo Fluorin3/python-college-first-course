@@ -28,3 +28,10 @@
 #     Слов: 0
 
 # Решение
+phrase = input("Фраза: ")
+
+if phrase == "":
+    print("Слов: 0")
+    
+else:
+    print(f"Слов: {phrase.count(' ') + 1}")

@@ -36,3 +36,12 @@
 #     Старт!
 
 # Решение
+n = int(input())
+
+if n < 1:
+    raise ValueError("Число вводимых секунд >= 1!")
+
+print(f"Секунд до старта: {n}")
+
+for i in range(n):
+    print(n-i)

@@ -27,3 +27,11 @@
 #     Сумма цифр: 3
 
 # Решение
+n = int(input("Номер заказа: "))
+
+total = 0
+for _ in range(len(str(n))):
+    total += n % 10
+    n //= 10
+    
+print(f"Сумма цифр: {total}")
