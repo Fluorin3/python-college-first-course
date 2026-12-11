@@ -32,3 +32,9 @@
 #   4) d
 
 # Решение
+products = []
+for _ in range(4):
+    a = input()
+    products.append(a)
+for i, name in enumerate(products, start=1):
+    print(f"{i}) {name}")

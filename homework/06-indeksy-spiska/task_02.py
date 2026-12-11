@@ -32,3 +32,6 @@
 #   3: 5
 
 # Решение
+readings = [int(input()) for _ in range(4)]
+for i in range(len(readings)):
+    print(f"{i}: {readings[i]}")
