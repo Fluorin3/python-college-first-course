@@ -29,3 +29,7 @@
 #   Отметок: 0
 
 # Решение
+length = int(input())
+marks = list(range(500, length + 1, 500))
+print(marks)
+print(f"Отметок: {len(marks)}")
