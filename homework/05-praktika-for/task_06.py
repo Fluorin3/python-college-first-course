@@ -26,3 +26,9 @@
 #   Цифр больше 6: 5
 
 # Решение
+code = input()
+count = 0
+for ch in code:
+    if int(ch) > 6:
+        count += 1
+print(f"Цифр больше 6: {count}")

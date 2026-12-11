@@ -33,3 +33,10 @@
 #   Сумма чётных: 0
 
 # Решение
+n = int(input())
+total = 0
+for _ in range(n):
+    x = int(input())
+    if x % 2 == 0:
+        total += x
+print(f"Сумма чётных: {total}")
